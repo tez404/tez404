@@ -1,16 +1,29 @@
-## Hi there 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=2F2F2F&section=header"/>
 
-<!--
-**tez404/tez404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+```zsh
+> neofetch
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="left" src="https://avatars.githubusercontent.com/u/250613472?v=4" width="170"/>
+
+```lua
+tez404@github.com
+▔▔▔▔▔▔▔▔▔▔▔▔▔
+OS: Windows 11
+Shell: Windows PowerShell
+IDE: VScode
+Location: Brazil
+Skills: Python, JavaScript, HTML, CSS, React, NextJS
+Languages: Portuguese Brazilian
+```
+
+<br clear="left"/>
+
+---
+
+<br clear="left"/>
+
+<br clear="left"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=2F2F2F&section=footer"/>
